@@ -6,7 +6,9 @@ Im Purab Pradhan, Just a guy interested in multiple aspects of life.
 Got multiple Interests and love each one of them.
 If an Idea strikes me, most chances I build it.
 
-Either you will find me Hitting the Gym or Prototyping random stuff.
+Either you'll find me Hitting the Gym or Prototyping random stuff.
+
+Sipping coffee!
 <hr>
 
 ### Tech Stack 🛠️
@@ -20,7 +22,7 @@ Either you will find me Hitting the Gym or Prototyping random stuff.
   <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
 </p>
 
-### Backend & Cloud
+### Backend & Cloud:
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
@@ -30,15 +32,11 @@ Either you will find me Hitting the Gym or Prototyping random stuff.
   <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
 </p>
 
-### Languages & Tools
+### Languages,Tools & Hardware
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-</p>
-
-### Hardware & Prototyping
-<p>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microcontrollers-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 </p>
