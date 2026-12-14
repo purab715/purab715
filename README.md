@@ -34,11 +34,13 @@ Sipping coffee!
 
 ### Languages,Tools & Hardware
 <p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
   <img src="https://img.shields.io/badge/Microcontrollers-00979D?style=flat-square&logo=arduino&logoColor=white"/>
+  
 </p>
 
 <hr>
